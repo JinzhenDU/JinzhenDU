@@ -1,33 +1,74 @@
-# Hi, I'm Jinzhen Du 👋
+# Hi, I'm Jinzhen Du
 
-**Mechanical Engineering Master's Student | Robotics & AI**
+**Mechanical Engineering Master's Student | Robotics · Computer Vision · 3D Perception**
 
-The University of Tokyo (UTokyo) · Yamakawa Laboratory · Japan
+The University of Tokyo (UTokyo) · Yamakawa Laboratory · Tokyo, Japan  
+Expected graduation: September 2028
 
-## About Me
+I'm interested in connecting visual perception with intelligent robotic motion. My background in surveying and mapping engineering introduced me to 3D reconstruction, point cloud processing and LiDAR–camera calibration. I am now exploring vision-guided robotic manipulation, motion planning and obstacle avoidance through graduate study and hands-on projects.
 
-I am a master's student in Mechanical Engineering at the University of Tokyo, interested in robotics, computer vision, 3D perception, and machine learning. I am developing my programming and engineering skills through academic research and hands-on technical projects.
+## Featured Projects
+
+### [Vision-Guided Robotic Arm Control and Obstacle Avoidance](https://github.com/JinzhenDU/vision-guided-robotic-arm)
+
+RGB-D perception-to-motion pipeline for a simulated Franka Panda robot, including 3D target localization, coordinate transformations, inverse kinematics, motion planning and sampled collision validation.
+
+- 10/10 successful optimized end-to-end simulation trials, compared with 5/10 baseline trials.
+- 4.98 mm mean Cartesian positioning error estimated from joint feedback and forward kinematics.
+- 90 motion planning experiments comparing RRTConnect, RRT* and PRM.
+
+**Tools:** ROS 2 · MoveIt 2 · Gazebo · OMPL · OpenCV · Python
+
+[System architecture](https://github.com/JinzhenDU/vision-guided-robotic-arm/blob/main/figures/00_system_architecture.png) · [Demonstration videos](https://github.com/JinzhenDU/vision-guided-robotic-arm/tree/main/videos)
+
+### [Real-Time Object Detection and Tracking](https://github.com/JinzhenDU/real-time-object-detection-tracking)
+
+GPU-accelerated detection and multi-object tracking with YOLO26n and ByteTrack, including transfer learning on VisDrone and inference performance evaluation.
+
+- 42.61 FPS end-to-end video tracking throughput in the fine-tuned model experiment.
+- 3.95× GPU inference speedup over CPU at input size 640 in the tested configuration.
+- 20-epoch VisDrone fine-tuning and validation.
+
+**Tools:** PyTorch · YOLO · ByteTrack · OpenCV · CUDA · Python
+
+[Tracking demo](https://github.com/JinzhenDU/real-time-object-detection-tracking/blob/main/demo/tracking_demo.gif)
+
+### [3D Point Cloud Registration](https://github.com/JinzhenDU/3d-point-cloud-registration)
+
+Rigid registration of synthetic and real-world point clouds using point-to-point ICP, point-to-plane ICP, FPFH and RANSAC.
+
+- 120 synthetic benchmark runs comparing pose errors, noise sensitivity and runtime.
+- Ten global registration trials on one real scan pair without a manually supplied initial pose.
+- Consistent final fitness of 64.76% and mean processing time of 203.61 ms across those trials.
+
+**Tools:** Open3D · NumPy · Matplotlib · Python
+
+[Alignment example](https://github.com/JinzhenDU/3d-point-cloud-registration/blob/main/results/global_benchmark/seed_42/alignment.png)
+
+The projects are learning-oriented implementations using established libraries and AI-assisted development. Results reflect the documented experimental configurations, rather than general performance guarantees. Each repository includes methodology, experimental results and limitations.
 
 ## Technical Background
 
-Foundational knowledge and academic exposure to:
-
 | Area | Tools and topics |
 | --- | --- |
-| Programming | Python, C++ |
-| Computer vision | OpenCV |
-| 3D perception | Open3D, point cloud processing |
-| Machine learning | PyTorch |
-| Robotics | ROS / ROS 2 |
-| Development environment | Linux |
+| Programming & development | Python, C++ foundations, Linux, Git |
+| Robotics | ROS 2, MoveIt 2, Gazebo, RViz2, motion planning |
+| Computer vision & machine learning | OpenCV, PyTorch, YOLO, object detection and tracking |
+| 3D perception | Open3D, point cloud registration, LiDAR–camera calibration |
 
-## Research & Technical Interests
+## Education
 
-- Robotics and intelligent systems
-- Computer vision and 3D perception
-- Machine learning
-- Autonomous systems
+- **The University of Tokyo** — Master's studies in Mechanical Engineering, 2026–2028 (expected)
+- **Northeastern University, China** — Bachelor's studies in Surveying and Mapping Engineering, 2021–2025
 
-## Career Interests
+## Research Interests
 
-Open to internship opportunities in robotics, AI, computer vision, and engineering within international working environments.
+- High-speed vision and vision-guided robot control
+- Robotic manipulation, motion planning and obstacle avoidance
+- 3D perception and machine learning for robotics
+
+## Opportunities
+
+Open to paid internships in robotics, computer vision, AI/ML, autonomous systems and engineering, particularly in international working environments.
+
+Languages: Chinese (native), English (IELTS 7.0 overall), Japanese (currently learning).
