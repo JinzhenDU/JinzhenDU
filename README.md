@@ -61,6 +61,8 @@ The projects are learning-oriented implementations using established libraries a
 - **The University of Tokyo** — Master's studies in Mechanical Engineering, 2026–2028 (expected)
 - **Northeastern University, China** — Bachelor's studies in Surveying and Mapping Engineering, 2021–2025
 
+During my undergraduate studies, I worked on UAV point cloud analysis for my thesis, developing methods to extract blasting-related boundaries in an open-pit mine. I also participated in projects involving LiDAR–camera mapping and SLAM, and built 3D models and visualizations for a geological digital twin. These experiences strengthened my skills in spatial data processing, programming and research-driven problem solving.
+
 ## Research Interests
 
 - High-speed vision and vision-guided robot control
