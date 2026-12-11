@@ -12,7 +12,7 @@ I am a master's student exploring how visual perception can guide robotic motion
 
 ### 01 · [Vision-Guided Robotic Arm Control & Obstacle Avoidance](https://github.com/JinzhenDU/vision-guided-robotic-arm)
 
-[<img src="https://raw.githubusercontent.com/JinzhenDU/vision-guided-robotic-arm/main/figures/00_system_architecture.png" alt="RGB-D perception-to-motion system architecture" width="720">](https://github.com/JinzhenDU/vision-guided-robotic-arm/blob/main/videos/vision_guided_demo3.mp4)
+[<img src="https://raw.githubusercontent.com/JinzhenDU/vision-guided-robotic-arm/main/videos/vision_guided_demo3_cropped.gif" alt="Simulated vision-guided Franka Panda arm avoiding two obstacles" width="720">](https://github.com/JinzhenDU/vision-guided-robotic-arm/blob/main/videos/vision_guided_demo3.mp4)
 
 Simulation-based RGB-D perception and motion control for a 7-DOF Franka Panda arm. The pipeline integrates target localization, coordinate transformation, inverse kinematics, OMPL planning, sampled collision validation and trajectory execution.
 
