@@ -1,80 +1,91 @@
-# Jinzhen Du
+# Jinzhen Du | Robotics & Computer Vision
 
-**Mechanical Engineering Master's Student | Robotics · Computer Vision · 3D Perception**
+**M1 Mechanical Engineering student · The University of Tokyo · Yamakawa Laboratory**
 
-The University of Tokyo (UTokyo) · Yamakawa Laboratory · Tokyo, Japan  
-Expected graduation: September 2028
+Tokyo, Japan · Expected graduation: September 2028
 
-I am a Mechanical Engineering master's student at the University of Tokyo, exploring the intersection of visual perception and robotic motion. My background in surveying and mapping engineering includes 3D reconstruction, point cloud processing and LiDAR–camera calibration. My current projects focus on robotic manipulation, collision-aware motion planning and GPU-accelerated computer vision.
+I am a master's student exploring how visual perception can guide robotic motion. My background in surveying and mapping engineering includes 3D reconstruction, point cloud processing and LiDAR–camera calibration. I build experimental projects in robotic manipulation, computer vision and 3D perception, with an emphasis on measurable results and reproducibility.
+
+**Open to paid research and engineering internships** in robotics, computer vision, machine learning and autonomous systems, including international and English-speaking teams.
 
 ## Featured Projects
 
-### [Vision-Guided Robotic Arm Control and Obstacle Avoidance](https://github.com/JinzhenDU/vision-guided-robotic-arm)
+### 01 · [Vision-Guided Robotic Arm Control & Obstacle Avoidance](https://github.com/JinzhenDU/vision-guided-robotic-arm)
 
-RGB-D perception-to-motion pipeline for a simulated Franka Panda robot, including 3D target localization, coordinate transformations, inverse kinematics, motion planning and sampled collision validation.
+[<img src="https://raw.githubusercontent.com/JinzhenDU/vision-guided-robotic-arm/main/figures/00_system_architecture.png" alt="RGB-D perception-to-motion system architecture" width="720">](https://github.com/JinzhenDU/vision-guided-robotic-arm/blob/main/videos/vision_guided_demo3.mp4)
 
-- 10/10 successful optimized end-to-end simulation trials, compared with 5/10 baseline trials.
-- 4.98 mm mean Cartesian positioning error estimated from joint feedback and forward kinematics.
-- 90 motion planning experiments comparing RRTConnect, RRT* and PRM.
-- Latest local multi-obstacle simulation trial: 2.96 mm Cartesian positioning error and zero invalid states across 286 sampled configurations (supporting results and third video not yet published).
-- Next development focus: implementing a custom joint-space RRT planner and investigating visual feedback control.
+Simulation-based RGB-D perception and motion control for a 7-DOF Franka Panda arm. The pipeline integrates target localization, coordinate transformation, inverse kinematics, OMPL planning, sampled collision validation and trajectory execution.
 
-**Tools:** ROS 2 · MoveIt 2 · Gazebo · OMPL · OpenCV · Python
+| Experimental result | Measurement |
+| --- | ---: |
+| Optimized end-to-end success | 10/10 (baseline: 5/10) |
+| Mean Cartesian positioning error, optimized trials | 4.98 mm |
+| Motion planning benchmark | 90/90 successful plans |
+| RRTConnect mean planning time | 14.63 ms |
+| Two-obstacle demo: positioning error | 6.38 mm |
+| Two-obstacle demo: invalid sampled states | 0/166 |
 
-[System architecture](https://github.com/JinzhenDU/vision-guided-robotic-arm/blob/main/figures/00_system_architecture.png) · [Demo 1](https://github.com/JinzhenDU/vision-guided-robotic-arm/blob/main/videos/vision_guided_demo1.mp4) · [Demo 2](https://github.com/JinzhenDU/vision-guided-robotic-arm/blob/main/videos/vision_guided_demo2.mp4)
+**Stack:** ROS 2 · MoveIt 2 · Gazebo · RViz2 · OMPL · OpenCV · Python
 
-### [Real-Time Object Detection and Tracking](https://github.com/JinzhenDU/real-time-object-detection-tracking)
+[Repository](https://github.com/JinzhenDU/vision-guided-robotic-arm) · [Demo 1](https://github.com/JinzhenDU/vision-guided-robotic-arm/blob/main/videos/vision_guided_demo1.mp4) · [Demo 2](https://github.com/JinzhenDU/vision-guided-robotic-arm/blob/main/videos/vision_guided_demo2.mp4) · **[Demo 3 — two obstacles](https://github.com/JinzhenDU/vision-guided-robotic-arm/blob/main/videos/vision_guided_demo3.mp4)** · [Demo 3 metrics](https://github.com/JinzhenDU/vision-guided-robotic-arm/blob/main/results/benchmarks/demo3_execution.json)
 
-GPU-accelerated detection and multi-object tracking with YOLO26n and ByteTrack, including transfer learning on VisDrone and inference performance evaluation.
+### 02 · [Real-Time Object Detection & Tracking](https://github.com/JinzhenDU/real-time-object-detection-tracking)
 
-- 42.61 FPS end-to-end video tracking throughput in the fine-tuned model experiment.
-- 3.95× GPU inference speedup over CPU at input size 640 in the tested configuration.
-- 20-epoch VisDrone fine-tuning and validation.
+[<img src="https://raw.githubusercontent.com/JinzhenDU/real-time-object-detection-tracking/main/demo/tracking_demo.gif" alt="Recorded vehicle detection and multi-object tracking demonstration" width="720">](https://github.com/JinzhenDU/real-time-object-detection-tracking)
 
-**Tools:** PyTorch · YOLO · ByteTrack · OpenCV · CUDA · Python
+GPU-accelerated YOLO26n and ByteTrack pipeline for detection, multi-object tracking and trajectory visualization. Includes structured outputs, CPU/GPU benchmarking and transfer learning on VisDrone.
 
-[Tracking demo](https://github.com/JinzhenDU/real-time-object-detection-tracking/blob/main/demo/tracking_demo.gif)
+| Experimental result | Measurement |
+| --- | ---: |
+| End-to-end video tracking | 42.61 FPS |
+| Peak detection-only throughput | 154.69 FPS |
+| GPU inference speedup at 640 input size | 3.95× |
+| VisDrone fine-tuning | 20 epochs |
 
-[![Object detection and tracking demonstration](https://raw.githubusercontent.com/JinzhenDU/real-time-object-detection-tracking/main/demo/tracking_demo.gif)](https://github.com/JinzhenDU/real-time-object-detection-tracking)
+**Stack:** PyTorch · YOLO · ByteTrack · OpenCV · CUDA · Python
 
-### [3D Point Cloud Registration](https://github.com/JinzhenDU/3d-point-cloud-registration)
+[Repository & benchmarks](https://github.com/JinzhenDU/real-time-object-detection-tracking) · [Tracking GIF](https://github.com/JinzhenDU/real-time-object-detection-tracking/blob/main/demo/tracking_demo.gif)
 
-Rigid registration of synthetic and real-world point clouds using point-to-point ICP, point-to-plane ICP, FPFH and RANSAC.
+### 03 · [3D Point Cloud Registration](https://github.com/JinzhenDU/3d-point-cloud-registration)
 
-- 120 synthetic benchmark runs comparing pose errors, noise sensitivity and runtime.
-- Ten global registration trials on one real scan pair without a manually supplied initial pose.
-- Consistent final fitness of 64.76% and mean processing time of 203.61 ms across those trials.
+[<img src="https://raw.githubusercontent.com/JinzhenDU/3d-point-cloud-registration/main/results/global_benchmark/seed_42/alignment.png" alt="Real scan alignment before registration, after RANSAC and after ICP refinement" width="720">](https://github.com/JinzhenDU/3d-point-cloud-registration)
 
-**Tools:** Open3D · NumPy · Matplotlib · Python
+Rigid 3D alignment using point-to-point ICP, point-to-plane ICP and FPFH–RANSAC global registration. Evaluates pose errors, noise sensitivity, runtime and repeatability on synthetic clouds and a real scan pair.
 
-[Alignment example](https://github.com/JinzhenDU/3d-point-cloud-registration/blob/main/results/global_benchmark/seed_42/alignment.png)
+| Experimental result | Measurement |
+| --- | ---: |
+| Synthetic ICP benchmark | 120 runs |
+| Global registration repeatability | 10 seeds, one real scan pair |
+| Final inlier fitness on that scan pair | 64.76% |
+| Mean global registration pipeline time | 203.61 ms |
 
-The projects are learning-oriented implementations using established libraries and AI-assisted development. Results reflect the documented experimental configurations, rather than general performance guarantees. Each repository includes methodology, experimental results and limitations.
+**Stack:** Open3D · NumPy · Matplotlib · Python
+
+[Repository & methodology](https://github.com/JinzhenDU/3d-point-cloud-registration) · [Real scan alignment](https://github.com/JinzhenDU/3d-point-cloud-registration/blob/main/results/global_benchmark/seed_42/alignment.png)
+
+---
+
+The projects are learning-oriented implementations using established libraries and AI-assisted development. Results are specific to the documented experimental setups. The robotics results are simulation-based, with position estimated from joint feedback and forward kinematics; sampled collision checks are not a continuous safety guarantee. Tracking throughput is hardware-specific, and registration fitness is not ground-truth pose accuracy.
 
 ## Technical Background
 
 | Area | Tools and topics |
 | --- | --- |
-| Programming & development | Python, C++ foundations, Linux, Git |
-| Robotics | ROS 2, MoveIt 2, Gazebo, RViz2, motion planning |
-| Computer vision & machine learning | OpenCV, PyTorch, YOLO, object detection and tracking |
+| Robotics | ROS 2, MoveIt 2, Gazebo, RViz2, inverse kinematics, motion planning |
+| Computer vision & ML | OpenCV, PyTorch, YOLO, object detection and tracking |
 | 3D perception | Open3D, point cloud registration, LiDAR–camera calibration |
+| Development | Python, C++ foundations, Linux, Git |
 
-## Education
+These are tools and topics I have worked with or am currently learning through academic and personal projects.
 
-- **The University of Tokyo** — Master's studies in Mechanical Engineering, 2026–2028 (expected)
-- **Northeastern University, China** — Bachelor's studies in Surveying and Mapping Engineering, 2021–2025
+## Education & Research
 
-During my undergraduate studies, I worked on UAV point cloud analysis for my thesis, developing methods to extract blasting-related boundaries in an open-pit mine. I also participated in projects involving LiDAR–camera mapping and SLAM, and built 3D models and visualizations for a geological digital twin. These experiences strengthened my skills in spatial data processing, programming and research-driven problem solving.
+**The University of Tokyo, Japan** — Master's studies, Mechanical Engineering (2026–2028 expected)  
+Yamakawa Laboratory · Research interests: high-speed vision, vision-guided robotic manipulation, motion planning and obstacle avoidance.
 
-## Research Interests
+**Northeastern University, China** — Bachelor's studies, Surveying and Mapping Engineering (2021–2025)  
+Undergraduate research and project experience: UAV point cloud analysis for open-pit mine boundary extraction, LiDAR–camera mapping, SLAM and geological digital twin visualization.
 
-- High-speed vision and vision-guided robot control
-- Robotic manipulation, motion planning and obstacle avoidance
-- 3D perception and machine learning for robotics
+## Languages
 
-## Opportunities
-
-**Open to paid research and engineering internships** in robotics, computer vision, AI/ML and autonomous systems. Interested in English-speaking and international teams.
-
-Languages: Chinese (native), English (IELTS 7.0 overall), Japanese (currently learning).
+Chinese (native) · English (IELTS 7.0 overall) · Japanese (learning)
