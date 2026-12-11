@@ -1,11 +1,11 @@
-# Hi, I'm Jinzhen Du
+# Jinzhen Du
 
 **Mechanical Engineering Master's Student | Robotics · Computer Vision · 3D Perception**
 
 The University of Tokyo (UTokyo) · Yamakawa Laboratory · Tokyo, Japan  
 Expected graduation: September 2028
 
-I'm interested in connecting visual perception with intelligent robotic motion. My background in surveying and mapping engineering introduced me to 3D reconstruction, point cloud processing and LiDAR–camera calibration. I am now exploring vision-guided robotic manipulation, motion planning and obstacle avoidance through graduate study and hands-on projects.
+I am a Mechanical Engineering master's student at the University of Tokyo, exploring the intersection of visual perception and robotic motion. My background in surveying and mapping engineering includes 3D reconstruction, point cloud processing and LiDAR–camera calibration. My current projects focus on robotic manipulation, collision-aware motion planning and GPU-accelerated computer vision.
 
 ## Featured Projects
 
@@ -16,10 +16,12 @@ RGB-D perception-to-motion pipeline for a simulated Franka Panda robot, includin
 - 10/10 successful optimized end-to-end simulation trials, compared with 5/10 baseline trials.
 - 4.98 mm mean Cartesian positioning error estimated from joint feedback and forward kinematics.
 - 90 motion planning experiments comparing RRTConnect, RRT* and PRM.
+- Latest local multi-obstacle simulation trial: 2.96 mm Cartesian positioning error and zero invalid states across 286 sampled configurations (supporting results and third video not yet published).
+- Next development focus: implementing a custom joint-space RRT planner and investigating visual feedback control.
 
 **Tools:** ROS 2 · MoveIt 2 · Gazebo · OMPL · OpenCV · Python
 
-[System architecture](https://github.com/JinzhenDU/vision-guided-robotic-arm/blob/main/figures/00_system_architecture.png) · [Demonstration videos](https://github.com/JinzhenDU/vision-guided-robotic-arm/tree/main/videos)
+[System architecture](https://github.com/JinzhenDU/vision-guided-robotic-arm/blob/main/figures/00_system_architecture.png) · [Demo 1](https://github.com/JinzhenDU/vision-guided-robotic-arm/blob/main/videos/vision_guided_demo1.mp4) · [Demo 2](https://github.com/JinzhenDU/vision-guided-robotic-arm/blob/main/videos/vision_guided_demo2.mp4)
 
 ### [Real-Time Object Detection and Tracking](https://github.com/JinzhenDU/real-time-object-detection-tracking)
 
@@ -32,6 +34,8 @@ GPU-accelerated detection and multi-object tracking with YOLO26n and ByteTrack, 
 **Tools:** PyTorch · YOLO · ByteTrack · OpenCV · CUDA · Python
 
 [Tracking demo](https://github.com/JinzhenDU/real-time-object-detection-tracking/blob/main/demo/tracking_demo.gif)
+
+[![Object detection and tracking demonstration](https://raw.githubusercontent.com/JinzhenDU/real-time-object-detection-tracking/main/demo/tracking_demo.gif)](https://github.com/JinzhenDU/real-time-object-detection-tracking)
 
 ### [3D Point Cloud Registration](https://github.com/JinzhenDU/3d-point-cloud-registration)
 
@@ -71,6 +75,6 @@ During my undergraduate studies, I worked on UAV point cloud analysis for my the
 
 ## Opportunities
 
-Open to paid internships in robotics, computer vision, AI/ML, autonomous systems and engineering, particularly in international working environments.
+**Open to paid research and engineering internships** in robotics, computer vision, AI/ML and autonomous systems. Interested in English-speaking and international teams.
 
 Languages: Chinese (native), English (IELTS 7.0 overall), Japanese (currently learning).
